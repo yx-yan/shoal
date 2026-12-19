@@ -1,0 +1,10 @@
+{
+  "name": "shoal",
+  "version": "0.1.0",
+  "description": "Split a request across parallel Codex and Claude Code workers, verify the combined result, and write a short report.",
+  "author": { "name": "Yuxuan Yan" },
+  "homepage": "https://github.com/yx-yan/shoal",
+  "repository": "https://github.com/yx-yan/shoal",
+  "license": "MIT",
+  "keywords": ["multi-agent", "codex", "orchestration", "git-worktree"]
+}

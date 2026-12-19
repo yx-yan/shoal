@@ -1,0 +1,12 @@
+{
+  "name": "shoal",
+  "description": "Shoal: lead parallel Codex and Claude Code workers from Claude Code.",
+  "owner": { "name": "Yuxuan Yan" },
+  "plugins": [
+    {
+      "name": "shoal",
+      "source": "./",
+      "description": "Split a request across parallel Codex and Claude Code workers, verify the combined result, and write a short report."
+    }
+  ]
+}
