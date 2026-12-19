@@ -32,9 +32,21 @@ Your current branch and your remote are never touched. Merging the integration b
 
 ## Install
 
+As a plugin (Claude Code 2.1.275 or later):
+
+```text
+/plugin install shoal --marketplace yx-yan/shoal
+```
+
+Then run it as `/shoal:shoal <request>`, or `/shoal <request>` when no other command uses that name.
+
+Or, from a clone, as a plain skill:
+
 ```bash
 ln -s "$PWD" ~/.claude/skills/shoal
 ```
+
+Pick one. With both installed you get two copies of the skill.
 
 Optional: open a VS Code terminal for each running worker.
 
